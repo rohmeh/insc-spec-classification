@@ -370,7 +370,7 @@ The paper citation is not yet available. In the meantime, if you use this code, 
   title        = {INSC-SPEC: Specimen-Level Insect Species Recognition from Multi-View Images and Videos},
   author       = {Mehra, Rohan and Demazier, Daphn{\'e} and Serres, Barth{\'e}l{\'e}my and Moreau, S{\'e}bastien and Venturini, Gilles},
   year         = {2026},
-  howpublished = {\url{https://github.com/<your-username>/<your-repo>}},
+  howpublished = {\url{https://github.com/rohmeh/insc-spec-classification}},
   note         = {GitHub repository}
 }
 ```
