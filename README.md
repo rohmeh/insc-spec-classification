@@ -28,7 +28,7 @@ Four classification architectures are supported:
 
 ## Table of Contents
 
-- [Requirements](#requirements)
+- [Installation](#installation)
 - [Hugging Face Authentication](#hugging-face-authentication)
 - [Command-Line Usage](#command-line-usage)
 - [Phase 1: Data Preparation (`prep`)](#phase-1-data-preparation-prep)
@@ -39,15 +39,36 @@ Four classification architectures are supported:
 
 ---
 
-## Requirements
+## Installation
 
-Install the required dependencies using:
+Clone the repository and move into its directory:
+
+```bash
+git clone https://github.com/rohmeh/insc-spec-classification.git
+cd insc-spec-classification
+```
+
+(Optional but recommended) create a virtual environment:
+
+```bash
+python -m venv venv
+
+# Linux / macOS
+source venv/bin/activate
+
+# Windows
+venv\Scripts\activate
+```
+
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
 A CUDA-capable GPU is strongly recommended for SAM3 detection and model training.
+
+All commands in the sections below are run from the root of the repository.
 
 ---
 
