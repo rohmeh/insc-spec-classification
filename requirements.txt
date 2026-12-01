@@ -1,0 +1,25 @@
+# Deep learning
+torch
+torchvision
+transformers
+peft
+
+# Data processing
+numpy
+pandas
+scipy
+scikit-learn
+Pillow
+opencv-python
+openpyxl
+
+# Visualisation and reporting
+matplotlib
+seaborn
+
+# Training utilities
+tqdm
+tensorboard
+
+# Hugging Face
+huggingface_hub

@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Hugging Face credentials and cache
+.cache/
+huggingface/
+**/.cache/huggingface/
+
+# Datasets and raw data
+data/
+dataset/
+datasets/
+Inference-Input/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+
+# Generated outputs
+CV-Train-Outputs/
+CV-Inference-Outputs/
+outputs/
+runs/
+logs/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
